@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "816904412024",
+    "project_id": "loginpage-21674",
+    "storage_bucket": "loginpage-21674.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816904412024:android:ac5695692077c4e8b5868d",
+        "android_client_info": {
+          "package_name": "com.example.signuppage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_EPmQsrnX63-8LzmvavvGZDcjK0fYA0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
